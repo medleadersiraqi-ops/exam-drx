@@ -12,3 +12,7 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "same-origin"
+
+# Asked for by the "Deploy to Netlify" link in README.md.
+[template.environment]
+  ADMIN_PASSWORD = "كلمة مرور لوحة الأستاذ، 8 أحرف أو أكثر"

@@ -15,6 +15,10 @@ ADMIN_PASSWORD=اكتب-كلمة-مرورك npm start
 
 ## النشر على Netlify
 
+[انشر الموقع بضغطة](https://app.netlify.com/start/deploy?repository=https://github.com/medleadersiraqi-ops/exam-drx): ينشئ نسخة من المستودع في حسابك ويسألك عن كلمة مرور الأستاذ.
+
+أو اربط هذا المستودع نفسه:
+
 1. ادخل Netlify بحساب GitHub الذي يملك هذا المستودع.
 2. في Netlify: Add new site ← Import an existing project ← اختر المستودع. الإعدادات تُقرأ من `netlify.toml`.
 3. في Site configuration ← Environment variables أضف `ADMIN_PASSWORD` (8 أحرف أو أكثر)، ثم أعد النشر.
